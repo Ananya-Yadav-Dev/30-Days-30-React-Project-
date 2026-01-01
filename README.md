@@ -20,11 +20,14 @@ A counter app using `useState` to update UI on button click.
 A button that toggles between liked and unliked states.
 
 **Day 4 – Light/Dark Mode Toggle**
-A single button to switch between light and dark themes.
+A single button to switch between light and dark themes and demonstrates state management and conditional rendering.
+
+**Day 5 – Interactive To-Do List App**
+An interactive To-Do List built with React that demonstrates state management, controlled form inputs, and dynamic UI updates using .map(). Users can add new tasks and remove completed ones instantly.
 
 ## 📌 Upcoming
 
-* Day 5: *(Coming Soon)*
+* Day 6: *(Coming Soon)*
 
 ---
 
