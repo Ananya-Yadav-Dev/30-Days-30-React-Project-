@@ -1,7 +1,3 @@
-Got it 👍 Here’s a **short, clean README version** 👇
-
----
-
 ## 🚀 30 Days, 30 React Projects
 
 A personal challenge to build **30 small React projects in 30 days** to strengthen React fundamentals.
@@ -10,34 +6,36 @@ A personal challenge to build **30 small React projects in 30 days** to strength
 
 ## ✅ Completed Projects
 
-**Day 1 – Digital Business Card**
-*A simple React component with name, photo, title, and links.
+**Day 1 – Digital Business Card**  
+*A simple React component with name, photo, title, and links.*
 
-**Day 2 – Click Counter**
-*A counter app using `useState` to update UI on button click.
+**Day 2 – Click Counter**  
+*A counter app using `useState` to update the UI on button click.*
 
-**Day 3 – Like Button**
-*A button that toggles between liked and unliked states.
+**Day 3 – Like Button**  
+*A button that toggles between liked and unliked states.*
 
-**Day 4 – Light/Dark Mode Toggle**
-*A single button to switch between light and dark themes and demonstrates state management and conditional rendering.
+**Day 4 – Light/Dark Mode Toggle**  
+*A single button to switch between light and dark themes, demonstrating state management and conditional rendering.*
 
-**Day 5 – Interactive To-Do List App**
-*An interactive To-Do List built with React that demonstrates state management, controlled form inputs, and dynamic UI updates using .map(). Users can add new tasks and remove completed ones instantly.
+**Day 5 – Interactive To-Do List App**  
+*An interactive To-Do List built with React that demonstrates state management, controlled form inputs, and dynamic UI updates using `.map()`. Users can add new tasks and remove completed ones instantly.*
+
+---
 
 ## 📌 Upcoming
 
-* Day 6: *(Coming Soon)*
+**Day 6**  
+*(Coming Soon)*
 
 ---
 
 ## 🛠 Tech Stack
 
-* React
-* JavaScript
-* CSS
+- React
+- JavaScript
+- CSS
 
 ---
 
 More projects coming soon 🚀
-
