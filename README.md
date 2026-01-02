@@ -21,11 +21,14 @@ A personal challenge to build **30 small React projects in 30 days** to strength
 **Day 5 – Interactive To-Do List App**  
 *An interactive To-Do List built with React that demonstrates state management, controlled form inputs, and dynamic UI updates using `.map()`. Users can add new tasks and remove completed ones instantly.*
 
+**Day 6 – Random Quote Generator App**
+*A dynamic Random Quote Generator built with React that demonstrates the use of useState and useEffect for fetching data and managing side effects. Users can generate and view new quotes instantly, showcasing API integration and reactive UI updates.*
+
 ---
 
 ## 📌 Upcoming
 
-**Day 6**  
+**Day 7**  
 *(Coming Soon)*
 
 ---
